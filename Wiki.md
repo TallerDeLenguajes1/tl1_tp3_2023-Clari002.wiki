@@ -1,0 +1,4 @@
+# ¿Que es una wiki?
+Un wiki es una colección de documentos web escritos en forma colaborativa. Básicamente, una página de wiki es una página web que todos en su clase pueden crear juntos, directo desde el navegador de Internet, sin que necesiten saber HTML. Un wiki empieza con una portada. Cada autor puede añadir otras páginas al wiki, simplemente creando un enlace hacia una página (nueva) que todavía no existe.
+## Para qué sirve
+Las wikis sirven para poner información y documentación del mismo repositorio. Como ser información del código, de cómo está organizado, partes de la lógica, errores, que cosas debes tener instaladas, etc.
